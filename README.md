@@ -1,5 +1,4 @@
 <h1 data-importer="text" align="left">💫 About Me:</h1>
-###
 
 <img data-importer="image" align="right" height="150" src="https://wallpapers-clan.com/wp-content/uploads/2025/11/hollow-knight-the-knight-nail-held-ready-purple-gradient-gif-desktop-wallpaper-preview.gif"  />
 
