@@ -28,9 +28,9 @@
 
 ###
 
-<img src="https://github-readme-stats.shion.dev/api?username=Maxime-Sim&theme=radical&hide_border=false&include_all_commits=false&count_private=false" />
-<img src="https://streak-stats.demolab.com/?user=Maxime-Sim&theme=radical&hide_border=false"> <br/>
 <div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Maxime-Sim&theme=radical&hide_border=false&include_all_commits=false&count_private=false" />
+  <img src="https://streak-stats.demolab.com/?user=Maxime-Sim&theme=radical&hide_border=false"> <br/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Maxime-Sim&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
 </div>
 
