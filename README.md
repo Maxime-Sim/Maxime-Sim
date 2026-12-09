@@ -1,7 +1,7 @@
 # 💫 About Me:
-<img align="right" height="150" src="https://media1.tenor.com/m/GbKNKL99i5wAAAAd/dandadan-okarun.gif"  />
+<img align="right" height="150" src="https://wallpapers-clan.com/wp-content/uploads/2025/11/hollow-knight-the-knight-nail-held-ready-purple-gradient-gif-desktop-wallpaper-preview.gif"  />
 
-🔭 I’m currently working on Unreal Engine
+🔭 I’m currently working on RTS project
 <br><br>
 👯 I’m training at Game Academy
 <br><br>
