@@ -18,22 +18,16 @@
 
 ###
 
-<div data-importer="socials" align="center">
-![](https://github-readme-stats.shion.dev/api?username=Maxime-Sim&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-</div>
-
 ###
 
 <br clear="both">
 
-<div data-importer="border">
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Maxime-Sim&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-</div>
-
 ###
 
 <div data-importer="stats" align="center">
-![](https://github-profile-trophy.vercel.app/?username=Maxime-Sim&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  <img src="https://raw.githubusercontent.com/Maxime-Sim/Maxime-Sim/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Maxime-Sim/Maxime-Sim/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/Maxime-Sim/Maxime-Sim/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
 </div>
 
 ###
